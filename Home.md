@@ -1,4 +1,4 @@
 Welcome to the twQ103-juego-de-la-flota wiki!
-A continuación, se muestra el diagrama de flujo del juego de la flota. Cabe destacar que antes de jugar se deben guardar los archivos imprimebarcos.h e imprimebombas.h con estos respectivos nombres
+A continuación, se muestra el diagrama de flujo de la cita con el médico. Cabe destacar que antes de jugar se deben guardar los archivos citatrauma, citagine, citaderma y citacardio en el bloc de notas (.txt) con estos respectivos nombres
 
-https://documentcloud.adobe.com/link/track?uri=urn%3Aaaid%3Ascds%3AUS%3A6c082f35-87f3-4eb7-b0d0-3b02b94cc406
+file:///C:/Users/alumno/Downloads/Untitled%20Diagram.pdf
