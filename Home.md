@@ -13,4 +13,4 @@ Cabe destacar que antes de jugar se deben guardar los archivos citatrauma, citag
 
 
 A continuación, se muestra el diagrama de flujo de la cita con el médico.
-https://documentcloud.adobe.com/link/track?uri=urn%3Aaaid%3Ascds%3AUS%3A726d5d46-54fb-4464-a82e-4eeddb609521
+![diagrama de flujo](https://user-images.githubusercontent.com/36934916/61371949-39cfef00-a896-11e9-858d-b439a9ec6be6.jpg)
