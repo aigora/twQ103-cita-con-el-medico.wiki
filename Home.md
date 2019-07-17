@@ -1,6 +1,7 @@
 Welcome to the twQ103-citamedico wiki!
 
 CITA CON EL MÉDICO
+
 El programa consiste en sacar una cita, dándote la opción de cuatro tipos de especialistas. 
 En primer lugar, para identificarte en el sistema debes dar tu nombre, tus apellidos y tu DNI (con letra). 
 El sistema te pide más información, tu edad, sexo y si eres fumador o no.
